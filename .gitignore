@@ -3,4 +3,5 @@
 *.zip
 *.gz
 *.mtx
+.Renviron
 
